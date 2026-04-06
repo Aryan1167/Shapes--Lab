@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Shapes_Lab.vcxproj" Id="b41fc578-1cbd-42ee-9ad9-1cebee8bdcf0" />
+</Solution>
